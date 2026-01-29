@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Covid-19 Report Data Analytics - Internship Project</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<script src="https://kit.fontawesome.com/a2e5b4f948.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <h1>📊 Covid-19 Data Analytics Dashboard</h1>
+
+    <marquee behavior="scroll" direction="left" scrollamount="6">
+        🔍 Real-time Insights: Comparing the annual report of Covid-19 🔍
+    </marquee>
+
+    <img src="chart.png" alt="Covid-19 report">
+
+    <p>
+As of July 2023, the total number of confirmed COVID-19 cases worldwide had crossed 770 million, with over 6.9 million reported deaths. The virus initially emerged in Wuhan, China, and spread globally within months, prompting the World Health Organization to declare it a pandemic in March 2020. The United States reported the highest number of cases, followed by India and Brazil. India alone recorded over 44.7 million confirmed cases, with Maharashtra, Kerala, and Tamil Nadu being the worst-hit states. Major waves occurred in 2020, early 2021 (Delta variant), and late 2021–22 (Omicron variant)
+    </p>
+
+    <p>
+Globally, the average mortality rate from COVID-19 stood at around 1.1%, though this varied drastically depending on country, healthcare access, and demographics. For instance, Italy saw an early surge in deaths during the initial outbreak, with fatality rates peaking at over 10% in March 2020. In India, over 530,000 COVID-related deaths were officially reported, but studies suggest the real toll might have been higher. The elderly and those with pre-existing conditions such as diabetes and hypertension were at significantly higher risk. Data analytics also revealed that densely populated urban areas experienced higher mortality peaks during major waves.
+    </p>
+
+    <marquee behavior="alternate" scrollamount="5">
+        📚 Did You Know? Covid-19 has variants such as alpha,beta,delta and omicron
+    </marquee>
+
+    <p>
+By the end of 2022, the global recovery rate from COVID-19 had improved significantly, rising above 97% in most countries. The introduction of vaccines like Pfizer-BioNTech, Moderna, Covaxin, and Covishield played a key role in this recovery. India administered over 2.2 billion vaccine doses by July 2023, with over 95% of the adult population receiving at least one dose. Hospitalization and death rates dropped sharply after the second dose rollout. Breakthrough infections occurred but were usually mild. Massive vaccination drives, especially in rural regions, showed how centralized data tracking systems helped manage healthcare logistics efficiently.
+    </p>
+
+    <p>
+       Data analytics was central to fighting the COVID-19 pandemic. Governments and researchers used real-time dashboards to monitor daily case counts, identify hotspots, and predict future waves using models like SEIR (Susceptible-Exposed-Infectious-Recovered). India's Aarogya Setu app used Bluetooth and GPS to track exposure risks, while global platforms like Our World in Data helped visualize trends across continents. Analytics also played a key role in vaccine distribution planning, ICU bed allocation, and forecasting oxygen demand. Machine learning tools were used to detect anomalies, predict risk zones, and optimize contact tracing — showing how tech and health converged during the crisis.
+    </p>
+
+    <marquee behavior="slide" direction="right" scrollamount="7">
+        🧠 Virus isn't just a microscopic organism , they are small piece of genetic information inside of a protective shell.
+    </marquee>
+  <footer class="site-footer">
+  <div class="footer-container">
+    <p><i class="fas fa-globe"></i> Connect with me:</p>
+    <div class="footer-links">
+      <a href="https://www.instagram.com/nethrashreenath" target="_blank">
+        <i class="fab fa-instagram"></i> Instagram
+      </a>
+      <a href="https://www.linkedin.com/in/nethra-k-s-300453291" target="_blank">
+        <i class="fab fa-linkedin"></i> LinkedIn
+      </a>
+      <a href="mailto:ksnethra1026gmail.com">
+        <i class="fas fa-envelope"></i> Contact Me
+      </a>
+    </div>
+    <p class="copyright">© 2025 Nethra. All rights reserved.</p>
+  </div>
+</footer>
+<script>
+  const marquee = document.querySelector('.marquee');
+  let scrollAmount = 0;
+
+  marquee.addEventListener('touchmove', (e) => {
+    marquee.scrollLeft += e.touches[0].clientX - scrollAmount;
+    scrollAmount = e.touches[0].clientX;
+  });
+
+  marquee.addEventListener('touchstart', (e) => {
+    scrollAmount = e.touches[0].clientX;
+  });
+</script>
+<script>
+  const icons = document.querySelectorAll('.social-link');
+  icons.forEach(icon => {
+    icon.addEventListener('mouseover', () => {
+      icon.classList.add('glow');
+    });
+    icon.addEventListener('mouseout', () => {
+      icon.classList.remove('glow');
+    });
+  });
+</script>
+</body>
+</html>
