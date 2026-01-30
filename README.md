@@ -43,5 +43,3 @@ The dashboard focuses on data storytelling, clean UI design, and informative con
 - Fixed background layout  
 - Custom footer design  
 
-## 📁 Project Structure
-
